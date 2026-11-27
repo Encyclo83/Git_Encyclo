@@ -1,3 +1,3 @@
-print(" Voici la première version de mon application ")
+print(" Voici la deuxième version de mon application ")
 
-print("accuracy:0.89")
+print("accuracy:0.75")
